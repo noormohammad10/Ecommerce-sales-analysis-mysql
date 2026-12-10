@@ -1,0 +1,4 @@
+payment_mode,delivered_orders,total_revenue,avg_order_value,max_single_transaction
+"Net Banking",7,8608050.00,1229721.43,2248000.00
+"Credit Card",7,2642625.00,377517.86,1010800.00
+UPI,4,973900.00,243475.00,473700.00

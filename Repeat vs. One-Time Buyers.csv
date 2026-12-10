@@ -1,0 +1,3 @@
+buyer_type,customer_count,customer_pct,total_revenue,revenue_share_pct
+"Repeat Buyer (2+ Orders)",6,75.00,11864975.00,97.06
+"One-Time Buyer (1 Order)",2,25.00,359600.00,2.94

@@ -1,0 +1,5 @@
+payment_mode,total_orders,delivered_orders,failed_orders,failure_rate_pct
+COD,2,0,2,100.00
+UPI,4,4,0,0.00
+"Credit Card",7,7,0,0.00
+"Net Banking",7,7,0,0.00

@@ -1,0 +1,9 @@
+customer_id,full_name,segment,last_order_date,recency_days,frequency_orders,monetary_value
+2,"Meera Nair",Corporate,2026-03-14,17,3,5034120.00
+5,"Vikram Singhania",Corporate,2026-01-19,71,3,2686530.00
+8,"Siddharth Malhotra",Corporate,2025-12-22,99,2,1898200.00
+1,"Aarav Sharma",Prime,2026-02-10,49,3,849925.00
+6,"Kabir Khan",Prime,2025-11-24,127,2,698200.00
+3,"Rohan Verma",Prime,2026-03-28,3,3,698000.00
+9,"Priya Deshmukh",Prime,2025-11-11,140,1,235600.00
+10,"Aditya Kulkarni",Regular,2026-02-25,34,1,124000.00

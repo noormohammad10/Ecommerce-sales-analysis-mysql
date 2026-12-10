@@ -1,0 +1,6 @@
+segment,rank_in_segment,full_name,city,total_orders,total_spend
+Regular,1,"Aditya Kulkarni",Bhopal,1,124000.00
+Prime,1,"Aarav Sharma",Mumbai,3,849925.00
+Prime,2,"Kabir Khan",Hyderabad,2,698200.00
+Corporate,1,"Meera Nair",Bengaluru,3,5034120.00
+Corporate,2,"Vikram Singhania",Indore,3,2686530.00

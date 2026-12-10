@@ -1,0 +1,5 @@
+category,order_appearances,total_units_sold,net_revenue,net_profit,revenue_share_pct
+Electronics,15,132,9733400.00,1389400.00,79.62
+Furniture,6,80,1514750.00,457250.00,12.39
+Appliances,3,13,547400.00,131400.00,4.48
+Accessories,5,31,429025.00,157025.00,3.51

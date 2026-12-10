@@ -1,0 +1,4 @@
+segment,active_customers,delivered_orders,total_units,net_revenue,revenue_share_pct,segment_aov
+Corporate,3,8,193,9618850.00,78.68,1202356.25
+Prime,4,9,61,2481725.00,20.30,275747.22
+Regular,1,1,2,124000.00,1.01,124000.00

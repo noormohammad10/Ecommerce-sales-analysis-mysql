@@ -1,0 +1,9 @@
+state,city,total_delivered_orders,corporate_orders,total_units_sold,net_revenue
+Karnataka,Bengaluru,3,3,92,5034120.00
+"Madhya Pradesh",Indore,3,3,57,2686530.00
+"Tamil Nadu",Chennai,2,2,44,1898200.00
+Maharashtra,Mumbai,3,0,22,849925.00
+Telangana,Hyderabad,2,0,12,698200.00
+Delhi,Delhi,3,0,23,698000.00
+Maharashtra,Nagpur,1,0,4,235600.00
+"Madhya Pradesh",Bhopal,1,0,2,124000.00

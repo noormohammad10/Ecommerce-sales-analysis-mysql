@@ -1,0 +1,3 @@
+order_status,affected_orders,lost_units,gross_revenue_lost,net_revenue_lost
+Returned,1,1,18000.00,18000.00
+Cancelled,1,2,36000.00,36000.00
